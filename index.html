@@ -36,11 +36,17 @@
   <p>Learn English, one step at a time.</p>
 
   <p>An educational project supporting SDG 4: Quality Education.</p>
-
+  
   <dialog id="welcome-modal">
   <p>Your learning journey starts here!</p>
   <button onclick="document.getElementById('welcome-modal').close()">OK</button>
   </dialog>
+
+  <script>
+  window.onload = function() {
+    document.getElementById('welcome-modal').showModal();
+  };
+  </script>
   
 </body>
 </html>
