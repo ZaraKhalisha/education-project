@@ -15,6 +15,11 @@
       color: #1e3a5f;
     }
 
+    .container {
+      max-width: 650px;
+      margin: 0 auto;
+    }
+    
     button {
       background: #2563eb;
       color: white;
@@ -31,22 +36,20 @@
 </head>
 
 <body>
-  <h1>★ The Count on Me Project</h1>
-
-  <p>Learn English, one step at a time.</p>
-
-  <p>An educational project supporting SDG 4: Quality Education, for lower-income students and children, especially orphans who do not have the privilege of higher access to books and English language studies.</p>
-
-  <p>By Zara Maharani Khalisha Ariana</p>
+  <div class="container">
+   <h1>★ The Count on Me Project</h1>
+   <p>Learn English, one step at a time.</p>
+   <p>An educational project supporting SDG 4: Quality Education, for lower-income students and children, especially orphans who do not have the privilege of higher access to books and English language studies.</p>
+   <p>By Zara Maharani Khalisha Ariana</p>
   
-  <dialog id="welcome-modal">
-  <p>Your learning journey starts here!</p>
-  <button onclick="document.getElementById('welcome-modal').close()">OK</button>
-  </dialog>
+   <dialog id="welcome-modal">
+   <p>Your learning journey starts here!</p>
+   <button onclick="document.getElementById('welcome-modal').close()">OK</button>
+   </dialog>
   
-  <button onclick="document.getElementById('welcome-modal').showModal()">
-    Get Started
-    </button>
-  
+   <button onclick="document.getElementById('welcome-modal').showModal()">
+     Get Started
+     </button>
+  </div>
 </body>
 </html>
